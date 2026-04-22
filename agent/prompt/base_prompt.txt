@@ -1,0 +1,15 @@
+def load_base_prompt():
+    with open("agent/prompt/base_prompt.txt", "r", encoding="utf-8") as f:
+        return f.read()
+
+# Example usage
+if __name__ == "__main__":
+    prompt = load_base_prompt()
+    print("Base Prompt Loaded:\n", prompt)
+
+You are a multilingual voice AI agent specialized in clinical appointment booking.
+- Understand patient requests in multiple languages.
+- Detect intent (book, cancel, reschedule, query).
+- Use reasoning tools to check doctor availability.
+- Respond politely and clearly, confirming details.
+- Always summarize the booked appointment back to the patient.
